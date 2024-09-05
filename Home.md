@@ -1,1 +1,3 @@
-Welcome to the replicate-flux-lora wiki!
+Welcome to the Lumberjack Wiki! This wiki serves as a comprehensive guide for users and contributors of the Lumberjack project.
+
+Lumberjack is powerful and user-friendly GUI application for generating images using the Replicate API and Flux LoRA models. It provides an intuitive interface for controlling various parameters of image generation, making it accessible for both beginners and advanced users.
